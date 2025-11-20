@@ -1,0 +1,6 @@
+@DocumentSignAPI_HostAddress = http://localhost:5294
+
+GET {{DocumentSignAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
